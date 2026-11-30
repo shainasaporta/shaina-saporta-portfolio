@@ -7,7 +7,7 @@
      
      <style>
        body{
-        background-color: black; 
+        background-color: 131a20; 
          color: white;
        }
        
@@ -34,12 +34,6 @@
          margin: 0px;
          font-size: 40px;
          text-align: center; 
-       }
-       
-       h2{ 
-      background-color: 66b3ff;
-         text-align: center;
-         font-size: 100px;
        }
        
        .menu-container {
@@ -118,11 +112,11 @@
   <body>
     <header>
       <h1>
-      Shaina Saporta
+      Shaina Saporta - Prints &amp; Mock-Ups
     </h1>
   
    <div class="menu-container">
-     <button class="menu-button" onclick="toggleMenu()">
+     <button class="menu-button" id="menuButton">
        <span></span>
        <span></span>
        <span></span>
@@ -134,14 +128,13 @@
        <li><a href="index.html">Home</a></li>
 
       <li class="dropdown">
-        <a href="#" onclick="togglePhotography(event)">Photography ▾</a>
+        <a href="#" id="photographyButton">Photography ▾</a>
 
   <ul class="dropdown-menu" id="photographyMenu">
     <li><a href="nature.html">Nature</a></li>
     <li><a href="animals.html">Animals</a></li>
-    <li><a href="people.html">People</a></li>
     <li><a href="events.html">Events</a></li>
-    <li><a href="buildings.html">Buildings</a></li>
+    <li><a href="street.html">On The Streets</a></li>
   </ul>
       </li>
 
@@ -155,19 +148,68 @@
        </header>
     
     <script>
-      function toggleMenu() {
-        document.getElementById("navigation").classList.toggle("active");
-      }
-      function togglePhotography(event) {
-  event.preventDefault();
-  document.getElementById("photographyMenu").classList.toggle("show");
-}
-    </script>
-    
-    <h2>
-      Prints &amp; Mock-Ups
-    </h2>
+  document.getElementById("menuButton").addEventListener("click", function() {
+    document.getElementById("navigation").classList.toggle("active");
+  });
 
+  document.getElementById("photographyButton").addEventListener("click", function(event) {
+    event.preventDefault();
+    document.getElementById("photographyMenu").classList.toggle("show");
+  });
+</script>
+    
+    <div class="container">
+      <div class="grid-item">
+        <img src="prints/Saporta_Shaina_A2-poster.png" alt="...">
+        <h2> Client Poster </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/Saporta_Shaina_A2-logos.png" alt="...">
+        <h2> Client Logo </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/artboard1.png" alt="...">
+        <h2> Logo Mock-Up </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/artboard2.png" alt="...">
+        <h2> Logo Mock-Up </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/threebarmenu.jpg" alt="...">
+        <h2> Menu Bar </h2>
+             
+        <img src="prints/mainpage.png" alt="...">
+        <h2> Main Page </h2>  
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/Menu.jpg" alt="...">
+        <h2> Menu </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/aboutus.jpg" alt="...">
+        <h2> Aboout Us </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/Events.jpg" alt="...">
+        <h2> Events </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="prints/contactus.jpg" alt="...">
+        <h2> Contact Us </h2>
+      </div>
+      
+      
+    </div>
+    
   </body>
   
 </html>

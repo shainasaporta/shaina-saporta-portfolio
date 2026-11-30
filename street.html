@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="EN-CA"> 
+   <head>
+    <meta charset="UTF-8">
+      <!-- Created by Shaina Saporta on -->
+     <title>Personal Portfolio</title>
+     
+     <style>
+       body{
+        background-color: 131a20; 
+         color: white;
+       } 
+       
+        .container{
+         display: grid;
+        grid-template-columns: 33% 33% 33%;
+        width: 1200px;
+        margin: 0 auto;
+         padding: 50px;
+        gap: 30px;
+       }
+       .grid-item img {
+         width: 100%;
+         border: 2px solid white;
+       }
+       
+       header { 
+         padding: 30px;
+         margin-bottom: 10px;
+      background-color: 66b3ff;
+      position: sticky;
+         top: 0px;
+         z-index: 100;
+       }
+       header h1 {
+         margin: 0px;
+         font-size: 40px;
+         text-align: center; 
+       }
+       
+       .menu-container {
+         position: absolute;
+         top: 22px;
+         right: 30px;
+         z-index: 101;
+       }
+       
+       .menu-button {
+         background: none;
+         border: none;
+         cursor: pointer;
+         padding: 10px;
+       }
+       
+       .menu-button span {
+         display: block;
+         width: 30px;
+         height: 3px;
+         background-color: white;
+         margin: 6px 0;
+       }
+       
+           .dropdown-menu {
+  display: none;
+  background-color: #444;
+}
+
+.dropdown-menu.show {
+  display: block;
+}
+
+.dropdown-menu a {
+  padding-left: 30px !important;
+}   
+       
+       #navigation {
+         display: none;
+         position: absolute;
+         right: 0;
+         top: 55px;
+         background-color: #333;
+         min-width: 200px;
+       }
+       
+       #navigation.active {
+  display: block;
+}
+
+#navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#navigation li {
+  position: relative;
+}
+
+#navigation a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+}
+
+#navigation a:hover {
+  background-color: #66b3ff;
+  color: black;
+}
+       
+     </style>
+  </head>
+  
+  <body>
+    <header>
+      <h1>
+      Shaina Saporta - Street Photography
+    </h1>
+  
+   <div class="menu-container">
+     <button class="menu-button" id="menuButton">
+       <span></span>
+       <span></span>
+       <span></span>
+       <span></span>
+     </button>
+     
+     <nav id="navigation">
+     <ul>
+       <li><a href="index.html">Home</a></li>
+
+      <li class="dropdown">
+        <a href="#" id="photographyButton">Photography ▾</a>
+
+  <ul class="dropdown-menu" id="photographyMenu">
+    <li><a href="nature.html">Nature</a></li>
+    <li><a href="animals.html">Animals</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="street.html">On The Streets</a></li>
+  </ul>
+      </li>
+
+      <li><a href="digital-art.html">Digital Art</a></li>
+
+      <li><a href="prints.html">Prints &amp; Mock-ups</a></li>
+       </ul>
+     </nav>
+     
+    </div>
+       </header>
+    
+    <script>
+  document.getElementById("menuButton").addEventListener("click", function() {
+    document.getElementById("navigation").classList.toggle("active");
+  });
+
+  document.getElementById("photographyButton").addEventListener("click", function(event) {
+    event.preventDefault();
+    document.getElementById("photographyMenu").classList.toggle("show");
+  });
+</script>
+    
+     <div class="container">
+      <div class="grid-item">
+        <img src="s_photos/Bike.png" alt="...">
+        <h2>Image 1</h2>
+      </div>
+      
+       <div class="grid-item">
+        <img src="s_photos/HMXV9343.JPG" alt="...">
+        <h2>Image 2</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/EBXA1589.JPG" alt="...">
+        <h2>Image 3</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/swimer.jpg" alt="...">
+        <h2>Image 4</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/GVOR8508.JPG" alt="...">
+        <h2>Image 5</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/IMG_1715.JPG" alt="...">
+        <h2>Image 6</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/IMG_1466.JPG" alt="...">
+        <h2>Image 7</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/IMG_1666.JPG" alt="...">
+        <h2>Image 8</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/IMG_1976.JPG" alt="...">
+        <h2>Image 9</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/kissanddance.png" alt="...">
+        <h2>Image 10</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/christinapiano.jpg" alt="...">
+        <h2>Image 11</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/lucy&kennedy.jpg" alt="...">
+        <h2>Image 12</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/VUHT2812.JPG" alt="...">
+        <h2>Image 13</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/miamibuilding.jpg" alt="...">
+        <h2>Image 14</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/VFAJ0395.JPG" alt="...">
+        <h2>Image 15</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/manyellowtable.png" alt="...">
+        <h2>Image 16</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/IMG_2763.JPG" alt="...">
+        <h2>Image 17</h2>
+      </div>
+      
+        <div class="grid-item">
+        <img src="s_photos/tramatizeddog.png" alt="...">
+        <h2>Image 18</h2>
+      </div>
+      
+    </div>
+
+  </body>
+  
+</html>

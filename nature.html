@@ -7,19 +7,21 @@
      
      <style>
        body{
-        background-color: black; 
+        background-color: 131a20; 
          color: white;
        }
        
        .container{
          display: grid;
-        grid-template-columns: 50% 50%;
-        width: 1150px;
+        grid-template-columns: 33% 33% 33%;
+        width: 1200px;
         margin: 0 auto;
-        gap: 50px;
+         padding: 50px;
+        gap: 30px;
        }
        .grid-item img {
          width: 100%;
+         border: 2px solid white;
        }
        
        header { 
@@ -36,12 +38,7 @@
          text-align: center; 
        }
        
-       h2{ 
-      background-color: 66b3ff;
-         text-align: center;
-         font-size: 100px;
-       }
-       
+ 
        .menu-container {
          position: absolute;
          top: 22px;
@@ -118,11 +115,11 @@
   <body>
     <header>
       <h1>
-      Shaina Saporta
+      Shaina Saporta - Nature Photography
     </h1>
   
    <div class="menu-container">
-     <button class="menu-button" onclick="toggleMenu()">
+     <button class="menu-button" id="menuButton">
        <span></span>
        <span></span>
        <span></span>
@@ -134,14 +131,13 @@
        <li><a href="index.html">Home</a></li>
 
       <li class="dropdown">
-        <a href="#" onclick="togglePhotography(event)">Photography ▾</a>
+        <a href="#" id="photographyButton">Photography ▾</a>
 
-  <ul class="dropdown-menu" id="photographyMenu">
+ <ul class="dropdown-menu" id="photographyMenu">
     <li><a href="nature.html">Nature</a></li>
     <li><a href="animals.html">Animals</a></li>
-    <li><a href="people.html">People</a></li>
     <li><a href="events.html">Events</a></li>
-    <li><a href="buildings.html">Buildings</a></li>
+    <li><a href="street.html">On The Streets</a></li>
   </ul>
       </li>
 
@@ -154,19 +150,109 @@
     </div>
        </header>
     
-    <script>
-      function toggleMenu() {
-        document.getElementById("navigation").classList.toggle("active");
-      }
-      function togglePhotography(event) {
-  event.preventDefault();
-  document.getElementById("photographyMenu").classList.toggle("show");
-}
-    </script>
-    
-    <h2>
-      Nature
-    </h2>
+   <script>
+  document.getElementById("menuButton").addEventListener("click", function() {
+    document.getElementById("navigation").classList.toggle("active");
+  });
+
+  document.getElementById("photographyButton").addEventListener("click", function(event) {
+    event.preventDefault();
+    document.getElementById("photographyMenu").classList.toggle("show");
+  });
+</script>
+
+    <div class="container">
+      <div class="grid-item">
+        <img src="n_photos/IMG_2453.jpg" alt="snowy mountain bright sunny and cloudy sky">
+        <h2>Image 1</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2738.jpg" alt="blue and green lake bright green pointy trees">
+        <h2>Image 2</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2360.jpg" alt="cloudy and icy mountain tops">
+        <h2>Image 3</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2803.jpg" alt="grey foggy mountain with drark green trees poking through">
+        <h2>Image 4</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2950.jpg" alt="waterfall inbetween the cracks of rocks">
+        <h2>Image 5</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_3322.JPG" alt="big waterfall into a lake sourounded by a bright green forest">
+        <h2>Image 6</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_1898.jpg" alt="...">
+        <h2>Image 7</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2110.jpg" alt="...">
+        <h2>Image 8</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2326.jpg" alt="...">
+        <h2>Image 9</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2033.jpg" alt="...">
+        <h2>Image 10</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_2147.jpg" alt="...">
+        <h2>Image 11</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_5885.png" alt="...">
+        <h2>Image 12</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_5919.png" alt="...">
+        <h2>Image 13</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/Israel.jpg" alt="...">
+        <h2>Image 14</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/IMG_6353.JPG" alt="...">
+        <h2>Image 15</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="n_photos/volcano.png" alt="...">
+        <h2>Image 16</h2>
+      </div>
+      
+       <div class="grid-item">
+        <img src="n_photos/IMG_1738.jpg" alt="...">
+        <h2>Image 17</h2>
+      </div>
+      
+       <div class="grid-item">
+        <img src="n_photos/IMG_2483.jpg" alt="...">
+        <h2>Image 18</h2>
+      </div>
+      
+    </div>
 
   </body>
   

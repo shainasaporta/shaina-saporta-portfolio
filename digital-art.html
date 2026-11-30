@@ -7,7 +7,7 @@
      
      <style>
        body{
-        background-color: black; 
+        background-color: 131a20; 
          color: white;
        }
        
@@ -34,12 +34,6 @@
          margin: 0px;
          font-size: 40px;
          text-align: center; 
-       }
-       
-       h2{ 
-      background-color: 66b3ff;
-         text-align: center;
-         font-size: 100px;
        }
        
        .menu-container {
@@ -118,11 +112,11 @@
   <body>
     <header>
       <h1>
-      Shaina Saporta
+      Shaina Saporta - Digital Art
     </h1>
   
    <div class="menu-container">
-     <button class="menu-button" onclick="toggleMenu()">
+     <button class="menu-button" id="menuButton">
        <span></span>
        <span></span>
        <span></span>
@@ -134,14 +128,13 @@
        <li><a href="index.html">Home</a></li>
 
       <li class="dropdown">
-        <a href="#" onclick="togglePhotography(event)">Photography ▾</a>
+        <a href="#" id="photographyBuutton">Photography ▾</a>
 
   <ul class="dropdown-menu" id="photographyMenu">
     <li><a href="nature.html">Nature</a></li>
     <li><a href="animals.html">Animals</a></li>
-    <li><a href="people.html">People</a></li>
     <li><a href="events.html">Events</a></li>
-    <li><a href="buildings.html">Buildings</a></li>
+    <li><a href="street.html">On The Streets</a></li>
   </ul>
       </li>
 
@@ -155,19 +148,59 @@
        </header>
     
     <script>
-      function toggleMenu() {
-        document.getElementById("navigation").classList.toggle("active");
-      }
-      function togglePhotography(event) {
-  event.preventDefault();
-  document.getElementById("photographyMenu").classList.toggle("show");
-}
-    </script>
-    
-    <h2>
-      Digital Art
-    </h2>
+  document.getElementById("menuButton").addEventListener("click", function() {
+    document.getElementById("navigation").classList.toggle("active");
+  });
 
+  document.getElementById("photographyButton").addEventListener("click", function(event) {
+    event.preventDefault();
+    document.getElementById("photographyMenu").classList.toggle("show");
+  });
+</script>
+    
+    <div class="container">
+      <div class="grid-item">
+        <img src="d_art/aromabanda.png" alt="...">
+        <h2> Magazine Cover </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="d_art/ShainaSaporta-skills.png" alt="...">
+        <h2> Magazine Cover </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="d_art/Icons.png" alt="...">
+        <h2> Duck Icons </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="d_art/mothernature.jpg" alt="...">
+        <h2> Mother Nature </h2>
+      </div>  
+      <div class="grid-item">
+        <img src="d_art/Enough.jpg" alt="...">
+        <h2> Text Art </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="d_art/selfportrait.jpg" alt="...">
+        <h2> Self Portrait </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="d_art/givemespace.png" alt="...">
+        <h2> Give Me Space Text Effect </h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="d_art/ShainaSaporta_MediaArts.jpg" alt="...">
+        <h2> Paint With Text </h2>
+      </div>
+      
+    </div>
+
+    
   </body>
   
 </html>

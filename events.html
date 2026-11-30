@@ -7,19 +7,21 @@
      
      <style>
        body{
-        background-color: black; 
+        background-color: 131a20; 
          color: white;
        }
        
        .container{
          display: grid;
-        grid-template-columns: 50% 50%;
-        width: 1150px;
+        grid-template-columns: 33% 33% 33%;
+        width: 1200px;
         margin: 0 auto;
-        gap: 50px;
+         padding: 50px;
+        gap: 30px;
        }
        .grid-item img {
          width: 100%;
+         border: 2px solid white;
        }
        
        header { 
@@ -35,13 +37,7 @@
          font-size: 40px;
          text-align: center; 
        }
-       
-       h2{ 
-      background-color: 66b3ff;
-         text-align: center;
-         font-size: 100px;
-       }
-       
+  
        .menu-container {
          position: absolute;
          top: 22px;
@@ -118,11 +114,11 @@
   <body>
     <header>
       <h1>
-      Shaina Saporta
+      Shaina Saporta - Event Photography
     </h1>
   
    <div class="menu-container">
-     <button class="menu-button" onclick="toggleMenu()">
+     <button class="menu-button" id="menuButton">
        <span></span>
        <span></span>
        <span></span>
@@ -134,14 +130,13 @@
        <li><a href="index.html">Home</a></li>
 
       <li class="dropdown">
-        <a href="#" onclick="togglePhotography(event)">Photography ▾</a>
+        <a href="#" id="photographyButton">Photography ▾</a>
 
-  <ul class="dropdown-menu" id="photographyMenu">
+ <ul class="dropdown-menu" id="photographyMenu">
     <li><a href="nature.html">Nature</a></li>
     <li><a href="animals.html">Animals</a></li>
-    <li><a href="people.html">People</a></li>
     <li><a href="events.html">Events</a></li>
-    <li><a href="buildings.html">Buildings</a></li>
+    <li><a href="street.html">On The Streets</a></li>
   </ul>
       </li>
 
@@ -155,18 +150,108 @@
        </header>
     
     <script>
-      function toggleMenu() {
-        document.getElementById("navigation").classList.toggle("active");
-      }
-      function togglePhotography(event) {
-  event.preventDefault();
-  document.getElementById("photographyMenu").classList.toggle("show");
-}
-    </script>
+  document.getElementById("menuButton").addEventListener("click", function() {
+    document.getElementById("navigation").classList.toggle("active");
+  });
+
+  document.getElementById("photographyButton").addEventListener("click", function(event) {
+    event.preventDefault();
+    document.getElementById("photographyMenu").classList.toggle("show");
+  });
+</script>
     
-    <h2>
-      Events
-    </h2>
+     <div class="container">
+      <div class="grid-item">
+        <img src="e_photos/IMG_1347.jpg" alt="...">
+        <h2>Image 1</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/IMG_1288.jpg" alt="...">
+        <h2>Image 2</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed.png" alt="...">
+        <h2>Image 3</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed1.png" alt="...">
+        <h2>Image 4</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed2.png" alt="...">
+        <h2>Image 5</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed3.png" alt="...">
+        <h2>Image 6</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed4.png" alt="...">
+        <h2>Image 7</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed6.png" alt="...">
+        <h2>Image 8</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed7.png" alt="...">
+        <h2>Image 9</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed8.png" alt="...">
+        <h2>Image 10</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed9.png" alt="...">
+        <h2>Image 11</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed10.png" alt="...">
+        <h2>Image 12</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed11.png" alt="...">
+        <h2>Image 13</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed12.png" alt="...">
+        <h2>Image 14</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed13.png" alt="...">
+        <h2>Image 15</h2>
+      </div>
+      
+      <div class="grid-item">
+        <img src="e_photos/unnamed14.png" alt="...">
+        <h2>Image 16</h2>
+      </div>
+      
+       <div class="grid-item">
+        <img src="e_photos/unnamed15.png" alt="...">
+        <h2>Image 17</h2>
+      </div>
+      
+       <div class="grid-item">
+        <img src="e_photos/unnamed16.png" alt="...">
+        <h2>Image 18</h2>
+      </div>
+      
+    </div>
 
   </body>
   
