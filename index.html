@@ -156,9 +156,24 @@
   background-color: #66b3ff;
   color: black;
 }
+       .collage-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);   /* centres the box */
+  z-index: 10;                        /* keeps it in front of the photos */
+  margin: 0;
+  padding: 15px 40px;
+  font-size: 3em;                     /* much smaller than the old 6em */
+  background-color: rgba(102, 179, 255, 0.92);   /* #66b3ff, slightly see-through */
+  border: 2px solid white;
+  border-radius: 10px;
+  white-space: nowrap;
+}
  
 
 .photo-collage {
+  position: relative;
   width: 100%;
   height: 780px;          /* taller to fit the bigger photos */
   overflow: hidden;
@@ -288,6 +303,8 @@
   <img src="a_photos/IMG_7907.JPG"        style="--x:1325; --y:778; --w:98;  --h:150"> <!-- storks -->
 </div>
   </div>
+  
+  <h2 class="collage-title">PORTFOLIO</h2>
 </div>
 
 <script>
@@ -296,9 +313,6 @@
   track.appendChild(track.firstElementChild.cloneNode(true));
 </script>
     
-    <h2>
-      PORTFOLIO
-    </h2>
     <div class="container">
       <div class="grid-item">
         <img src="IMG_0876.JPG" alt="I am standing on a bright multicoloured wall">
